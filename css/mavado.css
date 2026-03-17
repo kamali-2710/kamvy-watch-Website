@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body h2{
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.7rem;
+  margin-top: 1%;
+}
+.sells-page{
+  /* border: 3px solid rgb(23, 237, 7); */
+  width: 100%;
+  display: flex;
+  margin-top: 1%;
+}
+.sells-page .side-bar{
+   /* border: 1px solid rgb(38, 31, 18); */
+  /* height: 80vh; */
+  width: 25%;  
+  background-color:rgba(86, 63, 32, 0.041);
+ 
+}
+.side-bar h2{
+  margin-left: 20%;
+}
+.side-bar label{    
+  /* margin-top: 3%; */
+  margin-left: 20%;
+}
+.side-bar p{ 
+  margin-top: 4%;
+  margin-left: 20%;
+}
+.side-bar input[type="checkbox"] {
+  margin-top: 18px;
+  margin-left: 0%;
+  height: 15px;
+  width: 15px;
+  text-align: center;
+}
+.side-bar .range{
+  margin-left: 20%;
+}
+.side-bar p i{
+  text-align: center;
+}
+.side-bar .womens{
+  /* border: 1px solid rgb(53, 50, 50); */
+  height: 5%;
+  width: 25%;
+  margin-left: 20%;  
+  text-align: center;
+}
+.side-bar .women{
+  /* border: 1px solid rgb(53, 50, 50); */
+  height: 5%;
+  width: 25%; 
+  text-align: center;
+}
+
+.mavado-page .mavado{
+     /* border: 1px solid red; */
+     width: 75vw;
+}
+.mavado-page .mavado1-card{
+     /* border: 1px solid green; */
+    margin-top: -2.5%;
+     display: flex;
+}
+.mavado1-card .divite{
+     /* border: 1px solid; */
+     height: 45vh;
+     width: 25%;
+     overflow: hidden;
+     position: relative;
+}
+.mavado1-card .div1{
+    background: url(../mavadoimg/mavado1.jpg)no-repeat;
+    background-size: contain;
+     background-position: center;
+     transition: .10s;
+}
+.mavado1-card .divite:hover{
+    /* border: 1px solid rgb(17, 255, 0); */
+background: url(../mavadoimg/mavado1.1.jpg)no-repeat;
+    background-size: contain;
+    background-position: center;
+      transition: .8s;
+}
+.divite .cover{
+    /* border: 1px solid green; */
+    height: 100%;
+    width: 98%;
+  position: absolute;
+  top: 10%;
+}
+.divite:hover .cover{
+    background-color: rgba(66, 63, 69, 0.304);
+}
+.cover a h3{
+    /* border: 1px solid red; */
+    height: 13%;
+    width: 35%;
+    text-align: center;
+    margin: 85% 33% 0%;
+    padding-top:12px;
+    color: black;
+    font-size: 1rem;
+    border-radius: 5px;
+     background-color: rgb(206, 145, 64);
+}
+.cover a{
+    text-decoration: none;
+}
+.mavado1-card .div2{
+    background: url(../mavadoimg/mavado2.jpg)no-repeat;
+    background-size: contain;
+     background-position: center;
+     transition: .10s;
+}
+.mavado1-card .div2:hover{
+background: url(../mavadoimg/mavado2.1.jpg)no-repeat;
+    background-size: contain;
+    background-position: center;
+      transition: .8s;
+}
+.mavado1-card .div3{
+    background: url(../mavadoimg/mavado3.jpg)no-repeat;
+    background-size: contain;
+     background-position: center;
+     transition: .10s;
+}
+.mavado1-card .div3:hover{
+background: url(../mavadoimg/mavado3.1.jpg)no-repeat;
+    background-size: contain;
+    background-position: center;
+      transition: .8s;
+}
+.mavado1-card .div4{
+    background: url(../mavadoimg/mavado4.jpg)no-repeat;
+    background-size: contain;
+     background-position: center;
+     transition: .10s;
+}
+.mavado1-card .div4:hover{
+background: url(../mavadoimg/mavado4.jpg)no-repeat;
+    background-size: contain;
+    background-position: center;
+      transition: .8s;
+}
+.mavado-page .mavado2-card{
+     /* border: 1px solid; */
+     height: 50vh;
+     display: flex;
+}
+.mavado2-card .divite{
+     /* border: 1px solid; */
+     height: 45vh;
+     width: 25%;
+     overflow: hidden;
+     position: relative;
+}
+.mavado2-card .div5{
+    background: url(../mavadoimg/mavado5.jpg)no-repeat;
+    background-size: contain;
+     background-position: center;
+     transition: .10s;
+}
+.mavado2-card .div5:hover{
+background: url(../mavadoimg/mavado5.1.jpg)no-repeat;
+    background-size: contain;
+    background-position: center;
+      transition: .8s;
+}
+.divite .cover2{
+    /* border: 1px solid green; */
+   margin-top: 10%;
+    height: 90%;
+    width: 98%;
+   position: absolute;
+   top: 0%;
+}
+.divite:hover .cover2{
+    background-color: rgba(66, 63, 69, 0.304);
+}
+.cover2 h3{
+    /* border: 1px solid red; */
+    height: 13%;
+    width: 35%;
+    text-align: center;
+    margin: 90% 33% 0%;
+    padding-top:12px;
+    color: black;
+    font-size: 1rem;
+    border-radius: 5px;
+     background-color: rgb(206, 145, 64);
+}
+.cover2 a{
+    text-decoration: none;
+}
+.mavado2-card .div6{
+    background: url(../mavadoimg/mavado6.jpg)no-repeat;
+    background-size: contain;
+     background-position: center;
+     transition: .10s;
+}
+.mavado2-card .div6:hover{
+background: url(../sevenimg/seven6.1.jpg)no-repeat;
+    background-size: contain;
+    background-position: center;
+      transition: .8s;
+}
+.mavado2-card .div7{
+    background: url(../mavadoimg/mavado7.jpg)no-repeat;
+    background-size: contain;
+     background-position: center;
+     transition: .10s;
+}
+.mavado2-card .div7:hover{
+background: url(../mavadoimg/mavado7.jpg)no-repeat;
+    background-size: contain;
+    background-position: center;
+      transition: .8s;
+}
+.mavado2-card .div8{
+    background: url(../mavadoimg/mavado8.jpg)no-repeat;
+    background-size: contain;
+     background-position: center;
+     transition: .10s;
+}
+.mavado2-card .div8:hover{
+background: url(../mavadoimg/mavado8.jpg)no-repeat;
+    background-size: contain;
+    background-position: center;
+      transition: .8s;
+}
