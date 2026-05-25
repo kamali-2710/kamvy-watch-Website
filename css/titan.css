@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body h2 {
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.7rem;
+  margin-top: 9px;
+}
+.sells-page {
+  /* border: 3px solid rgb(23, 237, 7); */
+  width: 100%;
+  display: flex;
+  margin-top: 3px;
+  height: 92vh;
+}
+.sells-page .side-bar {
+  /* border: 1px solid rgb(38, 31, 18); */
+  /* height: 80vh; */
+  width: 25%;
+  background-color: rgba(86, 63, 32, 0.041);
+}
+.side-bar h2 {
+  margin-left: 20%;
+}
+.side-bar label {
+  /* margin-top: 3%; */
+  margin-left: 20%;
+}
+.side-bar p {
+  margin-top: 4%;
+  margin-left: 20%;
+}
+.side-bar input[type="checkbox"] {
+  margin-top: 18px;
+  margin-left: 0%;
+  height: 15px;
+  width: 15px;
+  text-align: center;
+}
+.side-bar .range {
+  margin-left: 20%;
+}
+.side-bar p i {
+  text-align: center;
+}
+.side-bar .womens {
+  /* border: 1px solid rgb(53, 50, 50); */
+  height: 5%;
+  width: 25%;
+  margin-left: 20%;
+  text-align: center;
+}
+.side-bar .women {
+  /* border: 1px solid rgb(53, 50, 50); */
+  height: 5%;
+  width: 25%;
+  text-align: center;
+}
+
+.titan-page .titan {
+  /* border: 1px solid red; */
+  width: 75vw;
+  height: 90vh;
+}
+.titan-page .titan1-card {
+  /* border: 1px solid rgb(43, 0, 128); */
+  /* margin-top: -2.5%; */
+  display: flex;
+}
+.titan1-card .divite {
+  /* border: 1px solid; */
+  height: 43vh;
+  width: 25%;
+  overflow: hidden;
+  position: relative;
+}
+.titan1-card .div1 {
+  background: url(../titanimg/img1.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.1s;
+}
+.titan1-card .divite:hover {
+  /* border: 1px solid rgb(17, 255, 0); */
+  background: url(../titanimg/img1.1.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.8s;
+}
+.divite .cover {
+  /* border: 1px solid green; */
+  height: 100%;
+  width: 98%;
+  position: absolute;
+  top: 2%;
+}
+.divite:hover .cover {
+  background-color: rgba(66, 63, 69, 0.304);
+}
+.cover a h3 {
+  /* border: 1px solid red; */
+  height: 13%;
+  width: 35%;
+  text-align: center;
+   margin: 90% 33% 0%;
+  padding-top: 12px;
+  color:white;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 5px;
+  background-color:rgb(193, 141, 74);
+}
+.cover a {
+  text-decoration: none;
+}
+.titan1-card .div2 {
+  background: url(../titanimg/img2.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.1s;
+}
+.titan1-card .div2:hover {
+  background: url(../titanimg/img2.1.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.8s;
+}
+.titan1-card .div3 {
+  background: url(../titanimg/titan1.webp) no-repeat;
+  background-size: 180px;
+  background-position: center;
+  transition: 0.1s;
+}
+.titan1-card .div3:hover {
+  background: url(../titanimg/titan1.1.jpg) no-repeat;
+  background-size: 180px;
+  background-position: center;
+  transition: 0.8s;
+}
+.titan1-card .div4 {
+  background: url(../titanimg/img3.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.1s;
+}
+.titan1-card .div4:hover {
+  background: url(../titanimg/img3.1.jpg) no-repeat;
+ background-size: 170px;
+  background-position: center;
+  transition: 0.8s;
+}
+.titan-page .titan2-card {
+  /* border: 1px solid; */
+  height: 50vh;
+  display: flex;
+}
+.titan2-card .divite {
+  /* border: 1px solid; */
+  height: 44vh;
+  width: 25%;
+  overflow: hidden;
+  position: relative;
+}
+.titan2-card .div5 {
+  background: url(../titanimg/img4.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.1s;
+}
+.titan2-card .div5:hover {
+  background: url(../titanimg/img4.1.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.8s;
+}
+.divite .cover2 {
+  /* border: 1px solid green; */
+  margin-top: 5%;
+  height: 90%;
+  width: 98%;
+  position: absolute;
+  top: 0%;
+}
+.divite:hover .cover2 {
+  background-color: rgba(66, 63, 69, 0.304);
+}
+.cover2 h3 {
+  /* border: 1px solid red; */
+  height: 14%;
+  width: 35%;
+  text-align: center;
+  margin: 90% 33% 0%;
+  padding-top: 12px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 5px;
+  background-color:rgb(193, 141, 74);
+}
+.cover2 a {
+  text-decoration: none;
+}
+.titan2-card .div6 {
+  background: url(../titanimg/img5.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.1s;
+}
+.titan2-card .div6:hover {
+  background: url(../titanimg/img5.1.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.8s;
+}
+.titan2-card .div7 {
+  background: url(../titanimg/img6.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.1s;
+}
+.titan2-card .div7:hover {
+  background: url(../titanimg/img6.1.jpg) no-repeat;
+  background-size: 170px;
+  background-position: center;
+  transition: 0.8s;
+}
+.titan2-card .div8 {
+  background: url(../titanimg/img7.jpg) no-repeat;
+ background-size: 170px;
+  background-position: center;
+  transition: 0.1s;
+}
+.titan2-card .div8:hover {
+  background: url(../titanimg/img7.1.jpg) no-repeat;
+ background-size: 170px;
+  background-position: center;
+  transition: 0.8s;
+}

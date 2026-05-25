@@ -8,15 +8,15 @@
   /* border: 1px solid red; */
   height: 100vh;
   width: 100%;
-   background-color: #898c8f;
-  background-blend-mode: hard-light;
-  background-size: cover;
+   background-color:rgb(245, 231, 214);
+  /* background-blend-mode: hard-light; */
+  /* background-size: cover; */
 }
 .signup-page .sign-cover {
   /* border: 1px solid; */
   height: 80vh;
   width: 70%;
-  background-color:rgb(220, 218, 218);
+  /* background-color :rgb(220, 218, 218); */
   /* box-shadow: outset 0px 0px 10px rgb(220, 226, 230) ; */
   border-radius: 20px;
   position: relative;
@@ -24,7 +24,9 @@
   left: 14.5%;
 }
 .sign-cover .signup {
-  /* border: 1px solid red; */
+  /* border: 1px solid burlywood; */
+  /* box-shadow: inset 0px 0px 10px burlywood; */
+   background-color:rgb(249, 240, 229);
   font-size: 0.9rem;
   display: flex;
 }

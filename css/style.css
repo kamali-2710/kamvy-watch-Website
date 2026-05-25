@@ -222,7 +222,7 @@ nav .icons i:hover {
   justify-content: center;
   align-items: center;
   border-radius: 10px;
-  background-color: burlywood;
+  background-color: rgb(216, 165, 98);
 }
 .home-content .btn a h5 {
   font-size: 1rem;
@@ -232,10 +232,10 @@ nav .icons i:hover {
   text-decoration: none;
 }
 .home-content .btn:hover {
-  background-color: black;
+  background-color: #000;
 }
 .home-content .btn a h5:hover {
-  color: white;
+   color: rgb(216, 165, 98);
 }
 @media all and (max-width: 768px) {
   nav ul {

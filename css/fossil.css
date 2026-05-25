@@ -1,36 +1,35 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Poppins", sans-serif;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
-body h2{
+body h2 {
   text-align: center;
   font-weight: 600;
   font-size: 1.7rem;
   margin-top: 1%;
 }
-.sells-page{
+.sells-page {
   /* border: 3px solid rgb(23, 237, 7); */
   width: 100%;
   display: flex;
   margin-top: 1%;
 }
-.sells-page .side-bar{
-   /* border: 1px solid rgb(38, 31, 18); */
+.sells-page .side-bar {
+  /* border: 1px solid rgb(38, 31, 18); */
   /* height: 80vh; */
-  width: 25%;  
-  background-color:rgba(86, 63, 32, 0.041);
- 
+  width: 25%;
+  background-color: rgba(86, 63, 32, 0.041);
 }
-.side-bar h2{
+.side-bar h2 {
   margin-left: 20%;
 }
-.side-bar label{    
+.side-bar label {
   /* margin-top: 3%; */
   margin-left: 20%;
 }
-.side-bar p{ 
+.side-bar p {
   margin-top: 4%;
   margin-left: 20%;
 }
@@ -41,199 +40,197 @@ body h2{
   width: 15px;
   text-align: center;
 }
-.side-bar .range{
+.side-bar .range {
   margin-left: 20%;
 }
-.side-bar p i{
+.side-bar p i {
   text-align: center;
 }
-.side-bar .womens{
+.side-bar .womens {
   /* border: 1px solid rgb(53, 50, 50); */
   height: 5%;
   width: 25%;
-  margin-left: 20%;  
+  margin-left: 20%;
   text-align: center;
 }
-.side-bar .women{
+.side-bar .women {
   /* border: 1px solid rgb(53, 50, 50); */
   height: 5%;
-  width: 25%; 
+  width: 25%;
   text-align: center;
 }
 
-.fasil-page .fasil{
-     /* border: 1px solid red; */
-     width: 75vw;
+.fasil-page .fasil {
+  /* border: 1px solid red; */
+  width: 75vw;
 }
-.fasil-page .fasil1-card{
-     /* border: 1px solid green; */
-      margin-top: -2.5%;
-     display: flex;
+.fasil-page .fasil1-card {
+  /* border: 1px solid green; */
+  margin-top: -2.5%;
+  display: flex;
 }
-.fasil1-card .divite{
-     /* border: 1px solid; */
-     height: 45vh;
-     width: 25%;
-     overflow: hidden;
-     position: relative;
+.fasil1-card .divite {
+  /* border: 1px solid; */
+  height: 45vh;
+  width: 25%;
+  overflow: hidden;
+  position: relative;
 }
-.fasil1-card .div1{
-    background: url(../fossilimg/fasil1.jpg)no-repeat;
-    background-size: contain;
-     background-position: center;
-     transition: .10s;
+.fasil1-card .div1 {
+  background: url(../fossilimg/fasil1.jpg) no-repeat;
+  background-size: 210px;
+  background-position: center;
+  transition: 0.1s;
 }
-.fasil1-card .divite:hover{
-    /* border: 1px solid rgb(17, 255, 0); */
-background: url(../fossilimg/fasil1.1.jpg)no-repeat;
-    background-size: contain;
-    background-position: center;
-      transition: .8s;
+.fasil1-card .divite:hover {
+  /* border: 1px solid rgb(17, 255, 0); */
+  background: url(../fossilimg/fasil1.1.jpg) no-repeat;
+  background-size: 210px;
+  background-position: center;
+  transition: 0.8s;
 }
-.divite .cover{
-    /* border: 1px solid green; */
-    height: 100%;
-    width: 98%;
+.divite .cover {
+  /* border: 1px solid green; */
+  height: 100%;
+  width: 98%;
   position: absolute;
-  top: 10%;
+  top: 8%;
 }
-.divite:hover .cover{
-    background-color: rgba(66, 63, 69, 0.304);
+
+.cover a h3 {
+  /* border: 1px solid red; */
+  height: 13%;
+  width: 35%;
+  text-align: center;
+  margin: 85% 33% 0%;
+  padding-top: 12px;
+  color: white;
+  font-weight: 500;
+  font-size: 1rem;
+  border-radius: 5px;
+  background-color: rgb(193, 141, 74);
 }
-.cover a h3{
-    /* border: 1px solid red; */
-    height: 13%;
-    width: 35%;
-    text-align: center;
-    margin: 85% 33% 0%;
-    padding-top:12px;
-    color: black;
-    font-size: 1rem;
-    border-radius: 5px;
-     background-color: rgb(206, 145, 64);
+.cover a {
+  text-decoration: none;
 }
-.cover a{
-    text-decoration: none;
+.fasil1-card .div2 {
+  background: url(..//fossilimg/fasil2.jpg) no-repeat;
+  background-size: 200px;
+  background-position: center;
+  transition: 0.1s;
 }
-.fasil1-card .div2{
-    background: url(..//fossilimg/fasil2.jpg)no-repeat;
-    background-size: contain;
-     background-position: center;
-     transition: .10s;
+.fasil1-card .div2:hover {
+  background: url(../fossilimg/fasil2.1.jpg) no-repeat;
+  background-size: 200px;
+  background-position: center;
+  transition: 0.8s;
 }
-.fasil1-card .div2:hover{
-background: url(../fossilimg/fasil2.1.jpg)no-repeat;
-    background-size: contain;
-    background-position: center;
-      transition: .8s;
+.fasil1-card .div3 {
+  background: url(../fossilimg/fasil3.jpg) no-repeat;
+  background-size: 210px;
+  background-position: center;
+  transition: 0.1s;
 }
-.fasil1-card .div3{
-    background: url(../fossilimg/fasil3.jpg)no-repeat;
-    background-size: contain;
-     background-position: center;
-     transition: .10s;
+.fasil1-card .div3:hover {
+  background: url(../fossilimg/fasil3.1.jpg) no-repeat;
+  background-size: 210px;
+  background-position: center;
+  transition: 0.8s;
 }
-.fasil1-card .div3:hover{
-background: url(../fossilimg/fasil3.1.jpg)no-repeat;
-    background-size: contain;
-    background-position: center;
-      transition: .8s;
+.fasil1-card .div4 {
+  background: url(../fossilimg/fasil4.jpg) no-repeat;
+  background-size: 210px;
+  background-position: center;
+  transition: 0.1s;
 }
-.fasil1-card .div4{
-    background: url(../fossilimg/fasil4.jpg)no-repeat;
-    background-size: contain;
-     background-position: center;
-     transition: .10s;
+.fasil1-card .div4:hover {
+  background: url(../fossilimg/fasil4.1.jpg) no-repeat;
+  background-size: 210px;
+  background-position: center;
+  transition: 0.8s;
 }
-.fasil1-card .div4:hover{
-background: url(../fossilimg/fasil4.1.jpg)no-repeat;
-    background-size: contain;
-    background-position: center;
-      transition: .8s;
+.fasil-page .fasil2-card {
+  /* border: 1px solid; */
+  height: 50vh;
+  display: flex;
 }
-.fasil-page .fasil2-card{
-     /* border: 1px solid; */
-     height: 50vh;
-     display: flex;
+.fasil2-card .divite {
+  /* border: 1px solid; */
+  height: 45vh;
+  width: 25%;
+  overflow: hidden;
+  position: relative;
 }
-.fasil2-card .divite{
-     /* border: 1px solid; */
-     height: 45vh;
-     width: 25%;
-     overflow: hidden;
-     position: relative;
+.fasil2-card .div5 {
+  background: url(../fossilimg/fasil5.jpg) no-repeat;
+  background-size: 230px;
+  background-position: center;
+  transition: 0.1s;
 }
-.fasil2-card .div5{
-    background: url(../fossilimg/fasil5.jpg)no-repeat;
-    background-size: contain;
-     background-position: center;
-     transition: .10s;
+.fasil2-card .div5:hover {
+  background: url(../fossilimg/fasil5.1.jpg) no-repeat;
+  background-size: 230px;
+  background-position: center;
+  transition: 0.8s;
 }
-.fasil2-card .div5:hover{
-background: url(../fossilimg/fasil5.1.jpg)no-repeat;
-    background-size: contain;
-    background-position: center;
-      transition: .8s;
+.divite .cover2 {
+  /* border: 1px solid green; */
+  margin-top: 5%;
+  height: 90%;
+  width: 98%;
+  position: absolute;
+  top: 0%;
 }
-.divite .cover2{
-    /* border: 1px solid green; */
-    margin-top: 10%;
-    height: 90%;
-    width: 98%;
-   position: absolute;
-   top: 0%;
+
+.cover2 h3 {
+  /* border: 1px solid red; */
+  height: 14%;
+  width: 35%;
+  text-align: center;
+  margin: 92% 33% 0%;
+  padding-top: 12px;
+  color: white;
+  font-weight: 500;
+  font-size: 1rem;
+  border-radius: 5px;
+  background-color: rgb(193, 141, 74);
 }
-.divite:hover .cover2{
-    background-color: rgba(66, 63, 69, 0.304);
+.cover2 a {
+  text-decoration: none;
 }
-.cover2 h3{
-    /* border: 1px solid red; */
-    height: 13%;
-    width: 35%;
-    text-align: center;
-    margin: 90% 33% 0%;
-    padding-top:12px;
-    color: black;
-    font-size: 1rem;
-    border-radius: 5px;
-     background-color: rgb(206, 145, 64);
+.fasil2-card .div6 {
+  background: url(../fossilimg/fasil6.jpg) no-repeat;
+  background-size: 210px;
+  background-position: center;
+  transition: 0.1s;
 }
-.cover2 a{
-    text-decoration: none;
+.fasil2-card .div6:hover {
+  background: url(../fossilimg/fasil6.1.jpg) no-repeat;
+  background-size: 210px;
+  background-position: center;
+  transition: 0.8s;
 }
-.fasil2-card .div6{
-    background: url(../fossilimg/fasil6.jpg)no-repeat;
-    background-size: contain;
-     background-position: center;
-     transition: .10s;
+.fasil2-card .div7 {
+  background: url(../fossilimg/fasil7.jpg) no-repeat;
+  background-size: 160px;
+  background-position: center;
+  transition: 0.1s;
 }
-.fasil2-card .div6:hover{
-background: url(../fossilimg/fasil6.1.jpg)no-repeat;
-    background-size: contain;
-    background-position: center;
-      transition: .8s;
+.fasil2-card .div7:hover {
+  background: url(../fossilimg/fasil7.1.jpg) no-repeat;
+  background-size: 160px;
+  background-position: center;
+  transition: 0.8s;
 }
-.fasil2-card .div7{
-    background: url(../fossilimg/fasil7.jpg)no-repeat;
-    background-size: contain;
-     background-position: center;
-     transition: .10s;
+.fasil2-card .div8 {
+  background: url(../fossilimg/fasil8.jpg) no-repeat;
+  background-size: 160px;
+  background-position: center;
+  transition: 0.1s;
 }
-.fasil2-card .div7:hover{
-background: url(../fossilimg/fasil7.1.jpg)no-repeat;
-    background-size: contain;
-    background-position: center;
-      transition: .8s;
-}
-.fasil2-card .div8{
-    background: url(../fossilimg/fasil8.jpg)no-repeat;
-    background-size: contain;
-     background-position: center;
-     transition: .10s;
-}
-.fasil2-card .div8:hover{
-background: url(../fossilimg/fasil8.1.jpg)no-repeat;
-    background-size: contain;
-    background-position: center;
-      transition: .8s;
+.fasil2-card .div8:hover {
+  background: url(../fossilimg/fasil8.1.jpg) no-repeat;
+  background-size: 160px;
+  background-position: center;
+  transition: 0.8s;
 }

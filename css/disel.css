@@ -78,14 +78,14 @@ body h2{
 }
 .disel1-card .div1{
     background: url(../diselimg/img1.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
      background-position: center;
      transition: .10s;
 }
 .disel1-card .divite:hover{
     /* border: 1px solid rgb(17, 255, 0); */
 background: url(../diselimg/img.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
     background-position: center;
       transition: .8s;
 }
@@ -96,9 +96,7 @@ background: url(../diselimg/img.jpg)no-repeat;
   position: absolute;
   top: 10%;
 }
-.divite:hover .cover{
-    background-color: rgba(171, 167, 176, 0.304);
-}
+
 .cover a h3{
     /* border: 1px solid red; */
     height: 13%;
@@ -106,47 +104,48 @@ background: url(../diselimg/img.jpg)no-repeat;
     text-align: center;
     margin: 85% 33% 0%;
     padding-top:12px;
-    color: black;
+    color: white;
     font-size: 1rem;
+    font-weight: 500;
     border-radius: 5px;
-     background-color: rgb(206, 145, 64);
+     background-color: rgb(193, 141, 74);
 }
 .cover a{
     text-decoration: none;
 }
 .disel1-card .div2{
     background: url(../diselimg/img2.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
      background-position: center;
      transition: .10s;
 }
 .disel1-card .div2:hover{
 background: url(../diselimg/img2.1.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
     background-position: center;
       transition: .8s;
 }
 .disel1-card .div3{
     background: url(../diselimg/img3.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
      background-position: center;
      transition: .10s;
 }
 .disel1-card .div3:hover{
 background: url(../diselimg/img3.1.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
     background-position: center;
       transition: .8s;
 }
 .disel1-card .div4{
     background: url(../diselimg/img4.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
      background-position: center;
      transition: .10s;
 }
 .disel1-card .div4:hover{
 background: url(../diselimg/img4.1.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
     background-position: center;
       transition: .8s;
 }
@@ -164,74 +163,73 @@ background: url(../diselimg/img4.1.jpg)no-repeat;
 }
 .disel2-card .div5{
     background: url(../diselimg/img5.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
      background-position: center;
      transition: .10s;
 }
 .disel2-card .div5:hover{
 background: url(../diselimg/img5.1.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
     background-position: center;
       transition: .8s;
 }
 .divite .cover2{
     /* border: 1px solid green; */
-     margin-top: 10%;
+     margin-top: 6%;
     height: 90%;
     width: 98%;
    position: absolute;
    top: 0%;
-}.divite:hover .cover2{
-    background-color: rgba(66, 63, 69, 0.304);
 }
 .cover2 h3{
     /* border: 1px solid red; */
-    height: 13%;
+    height: 14%;
     width: 35%;
     text-align: center;
     margin: 90% 33% 0%;
     padding-top:12px;
-    color: black;
+    color: white;
     font-size: 1rem;
+    font-weight: 500;
     border-radius: 5px;
-     background-color: rgb(206, 145, 64);
+     background-color: rgb(193, 141, 74);
 }
 .cover2 a{
     text-decoration: none;
 }
 .disel2-card .div6{
     background: url(../diselimg/img6.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
      background-position: center;
      transition: .10s;
 }
 .disel2-card .div6:hover{
 background: url(../diselimg/img6.1.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
     background-position: center;
       transition: .8s;
 }
 .disel2-card .div7{
     background: url(../diselimg/img7.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
      background-position: center;
      transition: .10s;
 }
 .disel2-card .div7:hover{
 background: url(../diselimg/img7.1.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
     background-position: center;
       transition: .8s;
 }
 .disel2-card .div8{
     background: url(../diselimg/img8.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
      background-position: center;
      transition: .10s;
 }
 .disel2-card .div8:hover{
 background: url(../diselimg/img8.1.jpg)no-repeat;
-    background-size: contain;
+    background-size: 160px;
     background-position: center;
       transition: .8s;
 }

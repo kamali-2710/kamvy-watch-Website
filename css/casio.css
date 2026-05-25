@@ -77,14 +77,14 @@ body h2 {
 }
 .casio1-card .div1 {
   background: url(../tissotimg/tissot1.jpg) no-repeat;
-  background-size: contain;
+  background-size: 250px;
   background-position: center;
   transition: 0.1s;
 }
 .casio1-card .divite:hover {
   /* border: 1px solid rgb(17, 255, 0); */
   background: url(../tissotimg/tissot1.1.jpg) no-repeat;
-  background-size: contain;
+  background-size: 250px;
   background-position: center;
   transition: 0.8s;
 }
@@ -95,57 +95,56 @@ body h2 {
   position: absolute;
   top: 10%;
 }
-.divite:hover .cover {
-  background-color: rgba(66, 63, 69, 0.304);
-}
+
 .cover a h3 {
   /* border: 1px solid red; */
-  height: 13%;
+  height: 12%;
   width: 35%;
   text-align: center;
   margin: 85% 33% 0%;
-  padding-top: 12px;
-  color: black;
+  padding-top: 10px;
+  color: white;
   font-size: 1rem;
+  font-weight: 500;
   border-radius: 5px;
-  background-color: rgb(206, 145, 64);
+  background-color:rgb(193, 141, 74);
 }
 .cover a {
   text-decoration: none;
 }
 .casio1-card .div2 {
   background: url(../tissotimg/tissot2.jpg) no-repeat;
-  background-size: contain;
+  background-size: 250px;
   background-position: center;
   transition: 0.1s;
 }
 .casio1-card .div2:hover {
   background: url(../tissotimg/tissot2.1.jpg) no-repeat;
-  background-size: contain;
+ background-size: 250px;
   background-position: center;
   transition: 0.8s;
 }
 .casio1-card .div3 {
   background: url(../tissotimg/tissot3.jpg) no-repeat;
-  background-size: contain;
+background-size: 210px;
   background-position: center;
   transition: 0.1s;
 }
 .casio1-card .div3:hover {
   background: url(../tissotimg/tissot3.1.jpg) no-repeat;
-  background-size: contain;
+ background-size: 210px;
   background-position: center;
   transition: 0.8s;
 }
 .casio1-card .div4 {
   background: url(../tissotimg/tissot4.jpg) no-repeat;
-  background-size: contain;
+ background-size: 210px;
   background-position: center;
   transition: 0.1s;
 }
 .casio1-card .div4:hover {
   background: url(../tissotimg/tissot4.1.jpg) no-repeat;
-  background-size: contain;
+ background-size: 210px;
   background-position: center;
   transition: 0.8s;
 }
@@ -163,75 +162,74 @@ body h2 {
 }
 .casio2-card .div5 {
   background: url(../tissotimg/tissot5.jpg) no-repeat;
-  background-size: contain;
+ background-size: 240px;
   background-position: center;
   transition: 0.1s;
 }
 .casio2-card .div5:hover {
   background: url(../tissotimg/tissot5.1.jpg) no-repeat;
-  background-size: contain;
+ background-size: 240px;
   background-position: center;
   transition: 0.8s;
 }
 .divite .cover2 {
   /* border: 1px solid green; */
-  margin-top: 10%;
+  margin-top: 6%;
   height: 90%;
   width: 98%;
   position: absolute;
   top: 0%;
 }
-.divite:hover .cover2 {
-  background-color: rgba(66, 63, 69, 0.304);
-}
+
 .cover2 h3 {
   /* border: 1px solid red; */
   height: 13%;
   width: 35%;
   text-align: center;
   margin: 90% 33% 0%;
-  padding-top: 12px;
-  color: black;
+  padding-top: 10px;
+  color: white;
   font-size: 1rem;
+  font-weight: 500;
   border-radius: 5px;
-  background-color: rgb(206, 145, 64);
+  background-color:rgb(193, 141, 74);
 }
 .cover2 a {
   text-decoration: none;
 }
 .casio2-card .div6 {
   background: url(../tissotimg/tissot6.jpg) no-repeat;
-  background-size: contain;
+  background-size: 240px;
   background-position: center;
   transition: 0.1s;
 }
 .casio2-card .div6:hover {
   background: url(../tissotimg/tissot6.1.jpg) no-repeat;
-  background-size: contain;
+ background-size: 240px;
   background-position: center;
   transition: 0.8s;
 }
 .casio2-card .div7 {
   background: url(../tissotimg/img7.jpg) no-repeat;
-  background-size: contain;
+ background-size: 210px;
   background-position: center;
   transition: 0.1s;
 }
 .casio2-card .div7:hover {
   background: url(../tissotimg/img7.1.jpg) no-repeat;
-  background-size: contain;
+  background-size: 210px;
   background-position: center;
   transition: 0.8s;
 }
 .casio2-card .div8 {
   background: url(../tissotimg/img8.jpg) no-repeat;
-  background-size: contain;
+  background-size: 210px;
   background-position: center;
   transition: 0.1s;
 }
 .casio2-card .div8:hover {
   background: url(../tissotimg/img8.1.jpg) no-repeat;
-  background-size: contain;
+ background-size: 210px;
   background-position: center;
   transition: 0.8s;
 }
