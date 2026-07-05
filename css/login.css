@@ -10,7 +10,7 @@
 .login-page {
   /* border: 1px solid red; */
   height: 100vh;
-  background-color: rgb(245, 231, 214);
+  background-color:rgb(167, 130, 84);
   /* background-color:rgb(235, 198, 150); */
   /* background-blend-mode: hard-light; */
   /* background-size: cover; */
@@ -95,14 +95,14 @@ input::placeholder {
   font-size: 0.9rem;
   margin: 4% 0%;
   padding: 2% 4%;
-  background-color: rgb(198, 147, 81);
+  background-color: rgb(163, 122, 70);
   border-radius: 10px;
   text-align: center;
   cursor: pointer;
   transition: 0.2s;
 }
 .box .btn:hover {
-  background-color: rgb(148, 58, 58);
+  background-color:rgba(0, 0, 0, 0.692);
 }
 
 .box .btn a {
